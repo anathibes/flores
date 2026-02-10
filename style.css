@@ -1,5 +1,5 @@
 :root{
-    --pink: #e84393;
+    --pink: #f5a9d0;
 }
 
 *{
@@ -19,14 +19,126 @@ html{
     overflow-x: hidden;
 }
 
+section{
+    padding: 2rem 9%;
+}
+
 header{
     position: fixed;
     top: 0; left: 0; right: 0;
     background: #fff;
     padding: 2rem 9%;
     display: flex;
+    align-items: center;
     justify-content: space-between;
     zindex: 1000;
     box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
 }
 
+header .logo{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 3rem;
+    color: #f5a9d0;
+    font-weight: 400;
+}
+
+header .logo span{
+    color: #f5a9d0;
+}
+
+header .navbar a{
+    font-size: 2rem;
+    padding: 0 1.5rem;
+    color: #666;
+}
+
+header .navbar a:hover{
+    color: var(--pink);
+}
+
+header .icons a{
+    font-size: 2.5rem;
+    color: #f5a9d0;
+    margin-left: 1.5rem;
+    cursor: pointer;
+}
+
+header .icons a:hover{
+    color: var(--pink);
+}
+
+#toggler{
+    display: none;
+}
+  
+header #toggler{
+    display: none;
+}
+
+header .fa-bars{
+    font-size: 3rem;
+    color: #f5a9d0;
+    cursor: pointer;
+    display: none;
+}
+
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: url(assets/home.png) no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    background-color: #fde6ef; /* cor de fundo igual da imagem */
+}
+
+.home .content{
+    max-width: 50rem;
+}
+
+@media (max-width:991px){
+    html{
+    font-size: 55%;
+    }
+}
+
+header{
+    padding: 2rem;
+}
+
+@media (max-width:991px){
+   
+    header .fa-bars{
+        display: block;
+    }
+    
+    header .navbar{
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        background: #eee;
+        border-top: .1rem solid rgba(0,0,0,.1);
+        display: none;
+    }
+
+    header #toggler:checked ~ .navbar{
+        display: block;
+    }
+
+    header .navbar a{
+        margin: 1.5rem;
+        padding: 1.5rem;
+        background: #fff;
+        border: .1rem solid rgba(0,0,0,.1);
+        display: block;
+    }
+
+    @media (max-width:450px){
+
+    html{
+    font-size: 50%;
+    }
+}
+
+}
