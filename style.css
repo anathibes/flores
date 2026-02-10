@@ -23,6 +23,21 @@ section{
     padding: 2rem 9%;
 }
 
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 9rem 3.5rem;
+    background: var(--pink);
+    color: #fff;
+    font-size: 1.7rem;
+    border-radius: 5rem;
+    cursor: pointer;
+}
+
+.btn.hover{
+    background: var(--pink);
+ }       
+
 header{
     position: fixed;
     top: 0; left: 0; right: 0;
@@ -31,7 +46,7 @@ header{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    zindex: 1000;
+    z-index: 1000;
     box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
 }
 
@@ -97,6 +112,49 @@ header .fa-bars{
 .home .content{
     max-width: 50rem;
 }
+
+.home .content h3{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 6rem;
+    color: #ff88c4;
+}
+
+.home .content span{
+    font-size: 3.5rem;
+    color:var(--pink);
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.home .content p{
+    font-size: 1.6rem;
+    color:#999;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+/* Botão 'shop now' - aparência delicada */
+.btn{
+    display: inline-block;
+    padding: .7rem 1.6rem;
+    background: #fff;
+    color: var(--pink);
+    border: .12rem solid var(--pink);
+    border-radius: 2.4rem;
+    font-size: 1.6rem;
+    font-weight: 400;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    text-transform: none;
+    letter-spacing: .02rem;
+    cursor: pointer;
+    transition: background .18s ease, color .18s ease, transform .08s ease;
+}
+
+.btn:hover{
+    background: var(--pink);
+    color: #fff;
+}
+
 
 @media (max-width:991px){
     html{
